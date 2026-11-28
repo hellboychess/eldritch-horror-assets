@@ -1,1 +1,0 @@
-# eldritch-horror-assets
